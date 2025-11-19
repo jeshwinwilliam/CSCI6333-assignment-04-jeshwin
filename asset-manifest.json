@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CSCI6333-assignment-04-jeshwin/static/css/main.76674aca.css",
+    "main.js": "/CSCI6333-assignment-04-jeshwin/static/js/main.2d218f52.js",
+    "index.html": "/CSCI6333-assignment-04-jeshwin/index.html",
+    "main.76674aca.css.map": "/CSCI6333-assignment-04-jeshwin/static/css/main.76674aca.css.map",
+    "main.2d218f52.js.map": "/CSCI6333-assignment-04-jeshwin/static/js/main.2d218f52.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.76674aca.css",
+    "static/js/main.2d218f52.js"
+  ]
+}
